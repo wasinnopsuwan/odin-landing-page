@@ -27,10 +27,12 @@ ul {
 a {
   text-decoration: none;
 }
-
+.hero-container,
 .navbar-container {
   max-width: 1080px;
   margin: 0 auto;
+}
+.navbar-container {
   color: #f9f1f8;
   display: flex;
   justify-content: space-between;
@@ -38,13 +40,15 @@ a {
   padding: 16px;
 }
 
-.navbar-wrapper {
+.navbar-wrapper,
+.hero-wrapper {
   width: 100%;
   background-color: #1f2937;
 }
 
 .navbar-logo {
   font-size: 24px;
+  font-weight: 800;
 }
 
 .navbar-right-side ul {
@@ -55,4 +59,49 @@ a {
 
 .navbar-right-side ul a {
   color: #f9f1f8;
+}
+
+.hero-container {
+  color: #f9f1f8;
+  display: flex;
+  padding: 16px;
+  gap: 16px;
+}
+
+.hero-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.hero-main-text {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.hero-secondary-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-sign-up {
+  background-color: #3882f6;
+  color: #f9f1f8;
+  border: #3882f6;
+  border-radius: 5px;
+  padding: 4px 16px;
+  align-self: flex-start;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.hero-image-container {
+  flex: 1;
+}
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
 }
