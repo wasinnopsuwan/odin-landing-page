@@ -31,7 +31,8 @@ a {
 .navbar-container,
 .info-container,
 .quote-container,
-.call-to-action-container {
+.call-to-action-container,
+.footer-container {
   max-width: 1080px;
   margin: 0 auto;
 }
@@ -44,14 +45,16 @@ a {
 }
 
 .navbar-section,
-.hero-section {
+.hero-section,
+.footer-section {
   background-color: #1f2937;
 }
 .navbar-section,
 .hero-section,
 .info-section,
 .quote-section,
-.call-to-action-section {
+.call-to-action-section,
+.footer-section {
   width: 100%;
 }
 
@@ -195,4 +198,16 @@ a {
 .call-to-action-btn {
   align-self: center;
   border: 2px solid #f9f1f8;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.footer-text {
+  color: #f9f1f8;
 }
