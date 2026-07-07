@@ -28,7 +28,8 @@ a {
   text-decoration: none;
 }
 .hero-container,
-.navbar-container {
+.navbar-container,
+.info-container {
   max-width: 1080px;
   margin: 0 auto;
 }
@@ -42,8 +43,12 @@ a {
 
 .navbar-wrapper,
 .hero-wrapper {
-  width: 100%;
   background-color: #1f2937;
+}
+.navbar-wrapper,
+.hero-wrapper,
+.info-wrapper {
+  width: 100%;
 }
 
 .navbar-logo {
@@ -65,6 +70,8 @@ a {
   color: #f9f1f8;
   display: flex;
   padding: 16px;
+  margin-bottom: 32px;
+
   gap: 16px;
 }
 
@@ -90,7 +97,7 @@ a {
   color: #f9f1f8;
   border: #3882f6;
   border-radius: 5px;
-  padding: 4px 16px;
+  padding: 8px 24px;
   align-self: flex-start;
   cursor: pointer;
   font-weight: 700;
@@ -99,9 +106,45 @@ a {
 .hero-image-container {
   flex: 1;
 }
+
 .hero-image {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 10px;
+}
+
+.info-wrapper {
+  padding: 16px;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+.info-header-text {
+  text-align: center;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  margin-bottom: 32px;
+}
+
+.info-card-container {
+  display: flex;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.info-card-image {
+  display: block;
+  width: 200px;
+  height: auto;
+  border: 1px solid #1f2937;
   border-radius: 10px;
 }
