@@ -29,7 +29,8 @@ a {
 }
 .hero-container,
 .navbar-container,
-.info-container {
+.info-container,
+.quote-container {
   max-width: 1080px;
   margin: 0 auto;
 }
@@ -47,7 +48,8 @@ a {
 }
 .navbar-wrapper,
 .hero-wrapper,
-.info-wrapper {
+.info-wrapper,
+.quote-wrapper {
   width: 100%;
 }
 
@@ -147,4 +149,25 @@ a {
   height: auto;
   border: 1px solid #1f2937;
   border-radius: 10px;
+}
+
+.quote-wrapper {
+  background-color: #e5e7eb;
+}
+
+.quote-container {
+  padding: 64px;
+}
+
+.quote-text {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.quote-author {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: right2;
 }
